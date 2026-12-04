@@ -1,5 +1,5 @@
-// Starlight Cartographer packages its offline canvas survey and four captured scenes into a dossier.
-// The game and screenshots are resolved beside this file; MAKEFUN_OUTPUT_DIR selects the output.
+// This entry gathers Starlight Cartographer and its survey screenshots into a dossier.
+// The kit locates those assets next to this file and supports a local output directory.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
